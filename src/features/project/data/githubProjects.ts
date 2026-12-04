@@ -75,7 +75,7 @@ export const githubProjects: GithubProject[] = [
     results:
       'Jogo completo publicado na Vercel com modo torneio (chaveamento até o campeão), editor de formações táticas, tela cheia e aviso de orientação para dispositivos móveis.',
     href: 'https://github.com/Guirn13/futebol-de-mesa',
-    demoHref: 'https://futebol-de-mesa.vercel.app',
+    demoHref: 'https://futebol-de-mesa-tau.vercel.app',
   },
   {
     name: 'Portfólio Técnico (guirn.com.br)',
