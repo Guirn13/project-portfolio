@@ -74,6 +74,7 @@ export const githubProjects: GithubProject[] = [
       'Calibrar atrito, restituição e colisões dos botões com a bola no Matter.js, sincronizar o loop de jogo com o estado do React sem perda de FPS e adaptar a viewport para desktop e mobile.',
     results:
       'Jogo completo publicado na Vercel com modo torneio (chaveamento até o campeão), editor de formações táticas, tela cheia e aviso de orientação para dispositivos móveis.',
+    href: 'https://github.com/Guirn13/futebol-de-mesa',
     demoHref: 'https://futebol-de-mesa.vercel.app',
   },
   {
