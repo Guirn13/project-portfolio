@@ -23,24 +23,26 @@ export function ProjectPage() {
         lineHeight="1.1"
         textAlign="center"
       >
-        Projetos
+        Projetos & Estudos de Caso
       </Text>
 
       <Text
-        maxW="720px"
+        maxW="760px"
         mt="4"
         color="gray.300"
         fontSize={{ base: 'sm', md: 'md' }}
         lineHeight="1.8"
+        textAlign="center"
       >
-        Alguns projetos publicados no meu GitHub.
+        Seleção dos meus principais projetos publicados no GitHub, detalhando o contexto de
+        negócio, decisões de arquitetura, desafios enfrentados e resultados técnicos.
       </Text>
 
       <SimpleGrid
-        columns={{ base: 1, md: 2, lg: 3 }}
-        gap="5"
+        columns={{ base: 1, lg: 2 }}
+        gap="6"
         w="100%"
-        maxW="1000px"
+        maxW="1120px"
         mt={{ base: 8, md: 10 }}
       >
         {githubProjects.map((project) => (
