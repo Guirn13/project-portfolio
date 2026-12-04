@@ -75,27 +75,29 @@ export function GithubProjectCard({ project }: GithubProjectCardProps) {
         </VStack>
 
         <HStack gap="5" mt="auto" pt="2">
-          <Link
-            href={project.href}
-            target="_blank"
-            rel="noreferrer"
-            color="cyan.300"
-            fontSize="sm"
-            fontWeight="700"
-            textDecoration="none"
-            _hover={{ color: 'cyan.200', textDecoration: 'underline' }}
-          >
-            Ver código no GitHub →
-          </Link>
+          {project.href && (
+            <Link
+              href={project.href}
+              target="_blank"
+              rel="noreferrer"
+              color="cyan.300"
+              fontSize="sm"
+              fontWeight="700"
+              textDecoration="none"
+              _hover={{ color: 'cyan.200', textDecoration: 'underline' }}
+            >
+              Ver código no GitHub →
+            </Link>
+          )}
 
           {project.demoHref && (
             <Link
               href={project.demoHref}
               target="_blank"
               rel="noreferrer"
-              color="gray.200"
+              color={project.href ? 'gray.200' : 'cyan.300'}
               fontSize="sm"
-              fontWeight="600"
+              fontWeight={project.href ? '600' : '700'}
               textDecoration="none"
               _hover={{ color: 'cyan.200', textDecoration: 'underline' }}
             >

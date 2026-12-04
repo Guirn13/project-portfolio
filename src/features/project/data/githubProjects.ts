@@ -7,7 +7,7 @@ export type GithubProject = {
   decisions: string
   challenges: string
   results: string
-  href: string
+  href?: string
   demoHref?: string
 }
 
@@ -59,6 +59,22 @@ export const githubProjects: GithubProject[] = [
     results:
       'Aplicação desktop completa com módulo de Backup e Restauração integrado, detecção automática de jogos (Game Booster) e script automatizado de publicação/assinatura.',
     href: 'https://github.com/Guirn13/pc-boost-studio',
+  },
+  {
+    name: 'Futebol de Botão',
+    tagline:
+      'Jogo web de futebol de mesa com física 2D em tempo real, IA adversária, formações táticas e modo torneio.',
+    language: 'TypeScript',
+    stack: ['React 18', 'TypeScript', 'Matter.js', 'HTML5 Canvas', 'Vite', 'Feature-Based'],
+    context:
+      'Recriar a experiência clássica do futebol de botão no navegador com física realista de colisões, escolha de clubes/formações e partidas rápidas contra IA ou em torneio eliminatório.',
+    decisions:
+      'Arquitetura baseada em features (match, menu, tactics, tournament), separando a engine de física (Matter.js), renderização em Canvas 2D e lógica de IA dos componentes React de HUD e placar.',
+    challenges:
+      'Calibrar atrito, restituição e colisões dos botões com a bola no Matter.js, sincronizar o loop de jogo com o estado do React sem perda de FPS e adaptar a viewport para desktop e mobile.',
+    results:
+      'Jogo completo publicado na Vercel com modo torneio (chaveamento até o campeão), editor de formações táticas, tela cheia e aviso de orientação para dispositivos móveis.',
+    demoHref: 'https://futebol-de-mesa.vercel.app',
   },
   {
     name: 'Portfólio Técnico (guirn.com.br)',
